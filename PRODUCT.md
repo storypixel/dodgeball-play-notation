@@ -12,6 +12,17 @@ Dodgeball coaches and players use the playbook to browse calls, understand seque
 
 Make each play easy to find, read, share, and animate without requiring users to understand the underlying notation.
 
+## Primary Authoring Intent
+
+Sam clarified after the guided builder launch that entering plays should mean
+describing the play in plain English and having Qwen generate the notation and
+animation. The form is a secondary editing tool, not the primary authoring flow.
+He is interested in specializing or training Qwen for this task. A local proof
+using his laptop's Qwen3-Coder-Next-4bit generated valid DBN and animations, but
+still made tactical/metadata mistakes. See experiments/qwen/README.md for evidence
+and limits. No weights were trained; public serving is unresolved. The shipped
+builder does not yet perform Qwen generation.
+
 ## Brand Personality
 
 Plain, direct, utilitarian, and deliberately old-web. The outer playbook is a basic black-and-white serif reference page. The court animator is a separate embedded tool with its own isolated visual system.

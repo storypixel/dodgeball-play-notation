@@ -1,0 +1,13 @@
+[Play "Short clock cover"]
+[Players "6"]
+[RequiresPlayers "U:3+"]
+[RequiresBalls "U:3"]
+[Burden "us"]
+[ThrowClock "2-4"]
+[Blocking "no-blocking"]
+[Balls "U:126 T:45"]
+
+1. {Our 1,2,6 come up to the line} :1  U126-line
+2. {1 and 6 throw at 4 (dodged); 2 fakes} :1  U1@T4% U6@T4% U2?
+3. {1 and 6 go back; 2 stays loaded at the line} :1  U16-back U2?
+4. {2 goes back} :1  U2-back

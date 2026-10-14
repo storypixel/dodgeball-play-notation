@@ -5,8 +5,16 @@ without first learning DBN. Requested by Sam after approving the language push.
 
 Now: guided setup/actions/conditions, raw DBN mode, local library, imports,
 downloads and explicit share links; update existing /callbook/ marketing page.
-Later: accounts, cloud playbook publishing, full rules engine, AI generation.
+The scope above records the shipped first interpretation, not the corrected
+authoring direction below. Later: accounts, cloud playbook publishing, full rules engine.
 Preserve the team playbook, existing notation editor and copy-prompt composer.
+
+Sam's post-launch correction: a person describes a play; Qwen generates the
+play. Natural-language authoring is the primary experience. Explore specialization
+using the notation rules, approved plays and reviewed description/DBN pairs.
+The existing converter defaults to big-pickle, not Qwen. No training or model
+route change has been performed. Keep parser validity separate from tactical
+fidelity when evaluating generated plays. Public serving architecture is unresolved.
 
 Design: coaches checking a bright phone courtside or writing plays at a desk.
 Light paper, dark ink, red ball accent, blue links; readable serif marketing

@@ -1,0 +1,3886 @@
+{
+  "started": "2026-10-05T03:24:13.995Z",
+  "model": "Qwen3-Coder-Next-4bit",
+  "endpoint": "http://100.71.215.30:8000/v1",
+  "temperature": 0,
+  "promptSHA256": "5bbf8d32aff9137075415bf9c424789abc4b5965407f98a24a57261e6ec28ae6",
+  "casesSHA256": "43518c5a2d3862d941c15cbc29c60ebd6b212fb0106e5c146b91efc4c6d65ca5",
+  "training": false,
+  "results": [
+    {
+      "id": "away-retreat",
+      "description": "Eight a side. Call this Away, Maya. We hold balls at 4, 5 and 6; they hold 2, 4 and 6. Only their loaded attackers come to the line and their 4 fakes once. Then their 4 throws at our 2, who dodges. As all three attackers fall back to deep, our three holders step up halfway (deep) and Maya, our 6, hits their 4 on the run. Nobody else throws. Keep the advance, their retreat, and Maya's counter simultaneous.",
+      "dbn": "[Play \"Away\"]\n[Badge \"3-ball defense\"]\n[Call \"Away, Maya\"]\n[Desc \"We hold balls at 4, 5 and 6; they hold 2, 4 and 6. Their loaded attackers come to the line; their 4 fakes once, then throws at our 2 (dodged). As all three attackers fall back to deep, our three holders step up halfway (deep) and Maya, our 6, hits their 4 on the run.\"]\n[Balls \"U:456 T:246\"]\n\n1. {Their loaded attackers take the line; their 4 fakes once} :1  T246-line T4?\n2. {Their 4 throws at our 2, who dodges} :1  T4@U2%\n3. {Their attackers fall back to deep; our holders step up halfway; Maya hits their 4 on the run} :1.2  T246-deep U456-deep U6@T4!",
+      "play": {
+        "id": "away",
+        "name": "Away",
+        "badge": "3-ball defense",
+        "call": "\"Away, Maya\"",
+        "desc": "We hold balls at 4, 5 and 6; they hold 2, 4 and 6. Their loaded attackers come to the line; their 4 fakes once, then throws at our 2 (dodged). As all three attackers fall back to deep, our three holders step up halfway (deep) and Maya, our 6, hits their 4 on the run.",
+        "setup": {
+          "us": [
+            {
+              "n": 1,
+              "x": 2,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 2,
+              "x": 15.714285714285714,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 3,
+              "x": 29.428571428571427,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 4,
+              "x": 43.14285714285714,
+              "y": 95,
+              "ball": true
+            },
+            {
+              "n": 5,
+              "x": 56.857142857142854,
+              "y": 95,
+              "ball": true
+            },
+            {
+              "n": 6,
+              "x": 70.57142857142857,
+              "y": 95,
+              "ball": true
+            },
+            {
+              "n": 7,
+              "x": 84.28571428571428,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 8,
+              "x": 98,
+              "y": 95,
+              "ball": false
+            }
+          ],
+          "them": [
+            {
+              "n": 1,
+              "x": 2,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 2,
+              "x": 15.714285714285714,
+              "y": 5,
+              "ball": true
+            },
+            {
+              "n": 3,
+              "x": 29.428571428571427,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 4,
+              "x": 43.14285714285714,
+              "y": 5,
+              "ball": true
+            },
+            {
+              "n": 5,
+              "x": 56.857142857142854,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 6,
+              "x": 70.57142857142857,
+              "y": 5,
+              "ball": true
+            },
+            {
+              "n": 7,
+              "x": 84.28571428571428,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 8,
+              "x": 98,
+              "y": 5,
+              "ball": false
+            }
+          ],
+          "balls": []
+        },
+        "steps": [
+          {
+            "label": "Their loaded attackers take the line; their 4 fakes once",
+            "summary": "to the line · 1 pump fake",
+            "dur": 1,
+            "moves": [
+              {
+                "team": "them",
+                "n": 2,
+                "to": [
+                  25,
+                  42
+                ]
+              },
+              {
+                "team": "them",
+                "n": 4,
+                "to": [
+                  50,
+                  42
+                ]
+              },
+              {
+                "team": "them",
+                "n": 6,
+                "to": [
+                  75,
+                  42
+                ]
+              }
+            ],
+            "fakes": [
+              {
+                "team": "them",
+                "n": 4,
+                "reps": 1
+              }
+            ]
+          },
+          {
+            "label": "Their 4 throws at our 2, who dodges",
+            "summary": "throw at 2",
+            "dur": 1,
+            "throws": [
+              {
+                "from": {
+                  "team": "them",
+                  "n": 4
+                },
+                "to": {
+                  "team": "us",
+                  "n": 2
+                },
+                "outcome": "dodged",
+                "curve": 14
+              }
+            ],
+            "dodges": [
+              {
+                "team": "us",
+                "n": 2
+              }
+            ]
+          },
+          {
+            "label": "Their attackers fall back to deep; our holders step up halfway; Maya hits their 4 on the run",
+            "summary": "to deep · throw at 4",
+            "dur": 1.2,
+            "moves": [
+              {
+                "team": "them",
+                "n": 2,
+                "to": [
+                  25,
+                  25
+                ]
+              },
+              {
+                "team": "them",
+                "n": 4,
+                "to": [
+                  50,
+                  25
+                ]
+              },
+              {
+                "team": "them",
+                "n": 6,
+                "to": [
+                  75,
+                  25
+                ]
+              },
+              {
+                "team": "us",
+                "n": 4,
+                "to": [
+                  10,
+                  75
+                ]
+              },
+              {
+                "team": "us",
+                "n": 5,
+                "to": [
+                  50,
+                  75
+                ]
+              },
+              {
+                "team": "us",
+                "n": 6,
+                "to": [
+                  90,
+                  75
+                ]
+              }
+            ],
+            "throws": [
+              {
+                "from": {
+                  "team": "us",
+                  "n": 6
+                },
+                "to": {
+                  "team": "them",
+                  "n": 4
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "model": "Qwen3-Coder-Next-4bit",
+      "endpoint": "http://100.71.215.30:8000/v1",
+      "milliseconds": 6016,
+      "attempts": [
+        {
+          "text": "[Play \"Away\"]\n[Badge \"3-ball defense\"]\n[Call \"Away, Maya\"]\n[Desc \"We hold balls at 4, 5 and 6; they hold 2, 4 and 6. Their loaded attackers come to the line; their 4 fakes once, then throws at our 2 (dodged). As all three attackers fall back to deep, our three holders step up halfway (deep) and Maya, our 6, hits their 4 on the run.\"]\n[Balls \"U:456 T:246\"]\n\n1. {Their loaded attackers take the line; their 4 fakes once} :1  T246-line T4?\n2. {Their 4 throws at our 2, who dodges} :1  T4@U2%\n3. {Their attackers fall back to deep; our holders step up halfway; Maya hits their 4 on the run} :1.2  T246-deep U456-deep U6@T4!",
+          "milliseconds": 6011,
+          "usage": {
+            "prompt_tokens": 6174,
+            "completion_tokens": 220,
+            "total_tokens": 6394,
+            "input_tokens": 6174,
+            "output_tokens": 220,
+            "prompt_tokens_details": {
+              "cached_tokens": 4096
+            },
+            "total_time": 5.9
+          },
+          "finishReason": "stop"
+        }
+      ],
+      "semantics": {
+        "passed": true,
+        "checks": [
+          {
+            "name": "players per side",
+            "pass": true
+          },
+          {
+            "name": "us starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "them starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "exact throwers, targets and outcomes; no extra throws",
+            "pass": true
+          },
+          {
+            "name": "response happens after the incoming throw",
+            "pass": true
+          },
+          {
+            "name": "attackers approach before incoming throw",
+            "pass": true
+          },
+          {
+            "name": "us moves in the required direction during counter",
+            "pass": true
+          },
+          {
+            "name": "them moves in the required direction during counter",
+            "pass": true
+          },
+          {
+            "name": "us no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "them no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "no unrequested fakes or repetitions",
+            "pass": true
+          },
+          {
+            "name": "no unrequested blocks",
+            "pass": true
+          },
+          {
+            "name": "no unrequested catches",
+            "pass": true
+          },
+          {
+            "name": "no unrequested grabs",
+            "pass": true
+          },
+          {
+            "name": "no unrequested returns",
+            "pass": true
+          },
+          {
+            "name": "no unrequested outs",
+            "pass": true
+          },
+          {
+            "name": "exact requested passes only",
+            "pass": true
+          },
+          {
+            "name": "ruleset not invented or lost",
+            "pass": true
+          },
+          {
+            "name": "adaptedFrom not invented or lost",
+            "pass": true
+          }
+        ]
+      },
+      "originalSemantics": {
+        "passed": true,
+        "checks": [
+          {
+            "name": "players per side",
+            "pass": true
+          },
+          {
+            "name": "us starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "them starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "exact throwers, targets and outcomes; no extra throws",
+            "pass": true
+          },
+          {
+            "name": "response happens after the incoming throw",
+            "pass": true
+          },
+          {
+            "name": "us moves during counter",
+            "pass": true
+          },
+          {
+            "name": "them moves during counter",
+            "pass": true
+          },
+          {
+            "name": "ruleset not invented or lost",
+            "pass": true
+          },
+          {
+            "name": "adaptedFrom not invented or lost",
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "mirror-middle",
+      "description": "Mirror against one throw, eight a side. Our loaded players are 1 left, 4 middle, 7 right. Their loaded players are 2, 4, 6. Their holders advance to the line; then their middle, 4, throws at our 4, who dodges. While those attackers retreat to deep, our three holders advance to deep and ONLY our middle 4 throws at their 4 and hits. Left and right retain their balls. It is a positional match, not the nearest defender.",
+      "dbn": "[Play \"Mirror\"]\n[Players \"8\"]\n[Badge \"3-ball defense\"]\n[Call \"Mirror\"]\n[Desc \"Our three ball-holders are spread across left, middle, and right on defense. Mirror is called against a one-ball attack: the first thrower triggers one matching defender, not the nearest player. The roles stay matched: left answers left, middle answers middle, and right answers right. Only their loaded attackers come forward; teammates without balls stay back. As our holders step to the line, their attackers fall back and only the matching holder fires. A multi-ball volley is a reset, not three mirror throws. Unlike Home and Away, no thrower is called — position decides.\"]\n[Balls \"U:147 T:246\"]\n\n1. {Their loaded attackers take the line; middle shows} :1  T246-line T4?\n2. {Their middle throws} :0.9  T4@U4%\n3. {Their attackers fall back — we step up about halfway, middle answers middle} :1.1  T246-deep U147-deep U4@T4!",
+      "play": {
+        "id": "mirror",
+        "name": "Mirror",
+        "badge": "3-ball defense",
+        "call": "\"Mirror\"",
+        "desc": "Our three ball-holders are spread across left, middle, and right on defense. Mirror is called against a one-ball attack: the first thrower triggers one matching defender, not the nearest player. The roles stay matched: left answers left, middle answers middle, and right answers right. Only their loaded attackers come forward; teammates without balls stay back. As our holders step to the line, their attackers fall back and only the matching holder fires. A multi-ball volley is a reset, not three mirror throws. Unlike Home and Away, no thrower is called — position decides.",
+        "setup": {
+          "us": [
+            {
+              "n": 1,
+              "x": 2,
+              "y": 95,
+              "ball": true
+            },
+            {
+              "n": 2,
+              "x": 15.714285714285714,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 3,
+              "x": 29.428571428571427,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 4,
+              "x": 43.14285714285714,
+              "y": 95,
+              "ball": true
+            },
+            {
+              "n": 5,
+              "x": 56.857142857142854,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 6,
+              "x": 70.57142857142857,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 7,
+              "x": 84.28571428571428,
+              "y": 95,
+              "ball": true
+            },
+            {
+              "n": 8,
+              "x": 98,
+              "y": 95,
+              "ball": false
+            }
+          ],
+          "them": [
+            {
+              "n": 1,
+              "x": 2,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 2,
+              "x": 15.714285714285714,
+              "y": 5,
+              "ball": true
+            },
+            {
+              "n": 3,
+              "x": 29.428571428571427,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 4,
+              "x": 43.14285714285714,
+              "y": 5,
+              "ball": true
+            },
+            {
+              "n": 5,
+              "x": 56.857142857142854,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 6,
+              "x": 70.57142857142857,
+              "y": 5,
+              "ball": true
+            },
+            {
+              "n": 7,
+              "x": 84.28571428571428,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 8,
+              "x": 98,
+              "y": 5,
+              "ball": false
+            }
+          ],
+          "balls": []
+        },
+        "steps": [
+          {
+            "label": "Their loaded attackers take the line; middle shows",
+            "summary": "to the line · 1 pump fake",
+            "dur": 1,
+            "moves": [
+              {
+                "team": "them",
+                "n": 2,
+                "to": [
+                  25,
+                  42
+                ]
+              },
+              {
+                "team": "them",
+                "n": 4,
+                "to": [
+                  50,
+                  42
+                ]
+              },
+              {
+                "team": "them",
+                "n": 6,
+                "to": [
+                  75,
+                  42
+                ]
+              }
+            ],
+            "fakes": [
+              {
+                "team": "them",
+                "n": 4,
+                "reps": 1
+              }
+            ]
+          },
+          {
+            "label": "Their middle throws",
+            "summary": "throw at 4",
+            "dur": 0.9,
+            "throws": [
+              {
+                "from": {
+                  "team": "them",
+                  "n": 4
+                },
+                "to": {
+                  "team": "us",
+                  "n": 4
+                },
+                "outcome": "dodged",
+                "curve": 14
+              }
+            ],
+            "dodges": [
+              {
+                "team": "us",
+                "n": 4
+              }
+            ]
+          },
+          {
+            "label": "Their attackers fall back — we step up about halfway, middle answers middle",
+            "summary": "to deep · throw at 4",
+            "dur": 1.1,
+            "moves": [
+              {
+                "team": "them",
+                "n": 2,
+                "to": [
+                  25,
+                  25
+                ]
+              },
+              {
+                "team": "them",
+                "n": 4,
+                "to": [
+                  50,
+                  25
+                ]
+              },
+              {
+                "team": "them",
+                "n": 6,
+                "to": [
+                  75,
+                  25
+                ]
+              },
+              {
+                "team": "us",
+                "n": 1,
+                "to": [
+                  10,
+                  75
+                ]
+              },
+              {
+                "team": "us",
+                "n": 4,
+                "to": [
+                  50,
+                  75
+                ]
+              },
+              {
+                "team": "us",
+                "n": 7,
+                "to": [
+                  90,
+                  75
+                ]
+              }
+            ],
+            "throws": [
+              {
+                "from": {
+                  "team": "us",
+                  "n": 4
+                },
+                "to": {
+                  "team": "them",
+                  "n": 4
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "model": "Qwen3-Coder-Next-4bit",
+      "endpoint": "http://100.71.215.30:8000/v1",
+      "milliseconds": 4985,
+      "attempts": [
+        {
+          "text": "[Play \"Mirror\"]\n[Players \"8\"]\n[Badge \"3-ball defense\"]\n[Call \"Mirror\"]\n[Desc \"Our three ball-holders are spread across left, middle, and right on defense. Mirror is called against a one-ball attack: the first thrower triggers one matching defender, not the nearest player. The roles stay matched: left answers left, middle answers middle, and right answers right. Only their loaded attackers come forward; teammates without balls stay back. As our holders step to the line, their attackers fall back and only the matching holder fires. A multi-ball volley is a reset, not three mirror throws. Unlike Home and Away, no thrower is called — position decides.\"]\n[Balls \"U:147 T:246\"]\n\n1. {Their loaded attackers take the line; middle shows} :1  T246-line T4?\n2. {Their middle throws} :0.9  T4@U4%\n3. {Their attackers fall back — we step up about halfway, middle answers middle} :1.1  T246-deep U147-deep U4@T4!",
+          "milliseconds": 4983,
+          "usage": {
+            "prompt_tokens": 6167,
+            "completion_tokens": 239,
+            "total_tokens": 6406,
+            "input_tokens": 6167,
+            "output_tokens": 239,
+            "prompt_tokens_details": {
+              "cached_tokens": 4096
+            },
+            "total_time": 4.96
+          },
+          "finishReason": "stop"
+        }
+      ],
+      "semantics": {
+        "passed": false,
+        "checks": [
+          {
+            "name": "players per side",
+            "pass": true
+          },
+          {
+            "name": "us starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "them starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "exact throwers, targets and outcomes; no extra throws",
+            "pass": true
+          },
+          {
+            "name": "response happens after the incoming throw",
+            "pass": true
+          },
+          {
+            "name": "attackers approach before incoming throw",
+            "pass": true
+          },
+          {
+            "name": "us moves in the required direction during counter",
+            "pass": true
+          },
+          {
+            "name": "them moves in the required direction during counter",
+            "pass": true
+          },
+          {
+            "name": "us no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "them no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "no unrequested fakes or repetitions",
+            "pass": false
+          },
+          {
+            "name": "no unrequested blocks",
+            "pass": true
+          },
+          {
+            "name": "no unrequested catches",
+            "pass": true
+          },
+          {
+            "name": "no unrequested grabs",
+            "pass": true
+          },
+          {
+            "name": "no unrequested returns",
+            "pass": true
+          },
+          {
+            "name": "no unrequested outs",
+            "pass": true
+          },
+          {
+            "name": "exact requested passes only",
+            "pass": true
+          },
+          {
+            "name": "ruleset not invented or lost",
+            "pass": true
+          },
+          {
+            "name": "adaptedFrom not invented or lost",
+            "pass": true
+          }
+        ]
+      },
+      "originalSemantics": {
+        "passed": true,
+        "checks": [
+          {
+            "name": "players per side",
+            "pass": true
+          },
+          {
+            "name": "us starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "them starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "exact throwers, targets and outcomes; no extra throws",
+            "pass": true
+          },
+          {
+            "name": "response happens after the incoming throw",
+            "pass": true
+          },
+          {
+            "name": "us moves during counter",
+            "pass": true
+          },
+          {
+            "name": "them moves during counter",
+            "pass": true
+          },
+          {
+            "name": "ruleset not invented or lost",
+            "pass": true
+          },
+          {
+            "name": "adaptedFrom not invented or lost",
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "three-ball-outsides",
+      "description": "Eight a side, three-ball Outsides 4, 1. Our holders are 1, 4 and 8; their holders are 3 and 7. Only our holders huddle, then fan to the front line. All three pump fake once together. In the next beat, our outside holders 1 and 8 throw together at their 4 and hit. Our middle holder 4 does not throw. Nobody on their team attacks.",
+      "dbn": "[Play \"Outside 4, 1\"]\n[Players \"8\"]\n[Balls \"U:148 T:37\"]\n\n1. {Our holders huddle tightly in the middle} :0.8  U148-huddle\n2. {Our holders fan to the front line} :0.9  U148-line\n3. {All three pump fake once together} :1.1  U148?\n4. {Our outside holders 1 and 8 throw at their 4 and hit} :1.0  U1@T4! U8@T4!",
+      "play": {
+        "id": "outside-4-1",
+        "name": "Outside 4, 1",
+        "setup": {
+          "us": [
+            {
+              "n": 1,
+              "x": 2,
+              "y": 95,
+              "ball": true
+            },
+            {
+              "n": 2,
+              "x": 15.714285714285714,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 3,
+              "x": 29.428571428571427,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 4,
+              "x": 43.14285714285714,
+              "y": 95,
+              "ball": true
+            },
+            {
+              "n": 5,
+              "x": 56.857142857142854,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 6,
+              "x": 70.57142857142857,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 7,
+              "x": 84.28571428571428,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 8,
+              "x": 98,
+              "y": 95,
+              "ball": true
+            }
+          ],
+          "them": [
+            {
+              "n": 1,
+              "x": 2,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 2,
+              "x": 15.714285714285714,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 3,
+              "x": 29.428571428571427,
+              "y": 5,
+              "ball": true
+            },
+            {
+              "n": 4,
+              "x": 43.14285714285714,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 5,
+              "x": 56.857142857142854,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 6,
+              "x": 70.57142857142857,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 7,
+              "x": 84.28571428571428,
+              "y": 5,
+              "ball": true
+            },
+            {
+              "n": 8,
+              "x": 98,
+              "y": 5,
+              "ball": false
+            }
+          ],
+          "balls": []
+        },
+        "steps": [
+          {
+            "label": "Our holders huddle tightly in the middle",
+            "summary": "parley: call play and choose target",
+            "dur": 0.8,
+            "moves": [
+              {
+                "team": "us",
+                "n": 1,
+                "to": [
+                  43.5,
+                  87
+                ]
+              },
+              {
+                "team": "us",
+                "n": 4,
+                "to": [
+                  50,
+                  87
+                ]
+              },
+              {
+                "team": "us",
+                "n": 8,
+                "to": [
+                  56.5,
+                  87
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Our holders fan to the front line",
+            "summary": "to the line",
+            "dur": 0.9,
+            "moves": [
+              {
+                "team": "us",
+                "n": 1,
+                "to": [
+                  25,
+                  58
+                ]
+              },
+              {
+                "team": "us",
+                "n": 4,
+                "to": [
+                  50,
+                  58
+                ]
+              },
+              {
+                "team": "us",
+                "n": 8,
+                "to": [
+                  75,
+                  58
+                ]
+              }
+            ]
+          },
+          {
+            "label": "All three pump fake once together",
+            "summary": "1 pump fake",
+            "dur": 1.1,
+            "fakes": [
+              {
+                "team": "us",
+                "n": 1,
+                "reps": 1
+              },
+              {
+                "team": "us",
+                "n": 4,
+                "reps": 1
+              },
+              {
+                "team": "us",
+                "n": 8,
+                "reps": 1
+              }
+            ]
+          },
+          {
+            "label": "Our outside holders 1 and 8 throw at their 4 and hit",
+            "summary": "throw at 4",
+            "dur": 1,
+            "throws": [
+              {
+                "from": {
+                  "team": "us",
+                  "n": 1
+                },
+                "to": {
+                  "team": "them",
+                  "n": 4
+                },
+                "curve": -12
+              },
+              {
+                "from": {
+                  "team": "us",
+                  "n": 8
+                },
+                "to": {
+                  "team": "them",
+                  "n": 4
+                },
+                "curve": 12
+              }
+            ]
+          }
+        ]
+      },
+      "model": "Qwen3-Coder-Next-4bit",
+      "endpoint": "http://100.71.215.30:8000/v1",
+      "milliseconds": 3591,
+      "attempts": [
+        {
+          "text": "[Play \"Outside 4, 1\"]\n[Players \"8\"]\n[Balls \"U:148 T:37\"]\n\n1. {Our holders huddle tightly in the middle} :0.8  U148-huddle\n2. {Our holders fan to the front line} :0.9  U148-line\n3. {All three pump fake once together} :1.1  U148?\n4. {Our outside holders 1 and 8 throw at their 4 and hit} :1.0  U1@T4! U8@T4!",
+          "milliseconds": 3590,
+          "usage": {
+            "prompt_tokens": 6152,
+            "completion_tokens": 130,
+            "total_tokens": 6282,
+            "input_tokens": 6152,
+            "output_tokens": 130,
+            "prompt_tokens_details": {
+              "cached_tokens": 4096
+            },
+            "total_time": 3.57
+          },
+          "finishReason": "stop"
+        }
+      ],
+      "semantics": {
+        "passed": true,
+        "checks": [
+          {
+            "name": "players per side",
+            "pass": true
+          },
+          {
+            "name": "us starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "them starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "exact throwers, targets and outcomes; no extra throws",
+            "pass": true
+          },
+          {
+            "name": "volley releases together",
+            "pass": true
+          },
+          {
+            "name": "us no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "them no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "all holders fake once immediately before release",
+            "pass": true
+          },
+          {
+            "name": "gather then advance then fake",
+            "pass": true
+          },
+          {
+            "name": "no unrequested fakes or repetitions",
+            "pass": true
+          },
+          {
+            "name": "no unrequested blocks",
+            "pass": true
+          },
+          {
+            "name": "no unrequested catches",
+            "pass": true
+          },
+          {
+            "name": "no unrequested grabs",
+            "pass": true
+          },
+          {
+            "name": "no unrequested returns",
+            "pass": true
+          },
+          {
+            "name": "no unrequested outs",
+            "pass": true
+          },
+          {
+            "name": "exact requested passes only",
+            "pass": true
+          },
+          {
+            "name": "ruleset not invented or lost",
+            "pass": true
+          },
+          {
+            "name": "adaptedFrom not invented or lost",
+            "pass": true
+          }
+        ]
+      },
+      "originalSemantics": {
+        "passed": true,
+        "checks": [
+          {
+            "name": "players per side",
+            "pass": true
+          },
+          {
+            "name": "us starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "them starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "exact throwers, targets and outcomes; no extra throws",
+            "pass": true
+          },
+          {
+            "name": "volley releases together",
+            "pass": true
+          },
+          {
+            "name": "us no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "them no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "all holders fake once before release",
+            "pass": true
+          },
+          {
+            "name": "ruleset not invented or lost",
+            "pass": true
+          },
+          {
+            "name": "adaptedFrom not invented or lost",
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "six-player-cover",
+      "description": "Six players on each side. A training adaptation called Cover and Retreat. Ruleset usad-foam-2026, adapted from british-cloth-5ball. Requires 4-6 live players for us and 1-6 for them, exactly 4 balls for us and 0-2 for them, burden on us, at least 3 seconds left on the throw clock, blocking allowed, opponents holding. Start with our 2,3,4,6 loaded and their 1,5 loaded. Our four holders take the line. Our 2 and 4 throw together at their 5, who dodges; our 3 and 6 hold and fake as cover. Then our 2 and 4 go to the back while 3 and 6 still cover. Only after that do 3 and 6 go back, retaining their balls. Nobody else moves or throws.",
+      "dbn": "[Play \"Cover and Retreat\"]\n[Players \"6\"]\n[Ruleset \"usad-foam-2026\"]\n[AdaptedFrom \"british-cloth-5ball\"]\n[RequiresPlayers \"U:4-6 T:1-6\"]\n[RequiresBalls \"U:4 T:0-2\"]\n[Burden \"us\"]\n[ThrowClock \"3+\"]\n[Blocking \"allowed\"]\n[OpponentState \"holding\"]\n[Balls \"U:2346 T:15\"]\n\n1. {Loaded players take the line} :1 U2346-line\n2. {Two throw; two hold as cover} :1 U2@T5% U4@T5% U36?\n3. {Throwers retreat under cover} :1 U24-back U36?\n4. {Cover players retreat} :1 U36-back",
+      "play": {
+        "id": "cover-and-retreat",
+        "name": "Cover and Retreat",
+        "ruleset": "usad-foam-2026",
+        "adaptedFrom": "british-cloth-5ball",
+        "conditions": {
+          "livePlayers": {
+            "us": {
+              "min": 4,
+              "max": 6
+            },
+            "them": {
+              "min": 1,
+              "max": 6
+            }
+          },
+          "balls": {
+            "us": {
+              "min": 4,
+              "max": 4
+            },
+            "them": {
+              "min": 0,
+              "max": 2
+            }
+          },
+          "burden": "us",
+          "blocking": "allowed",
+          "opponentState": "holding",
+          "throwClock": {
+            "min": 3,
+            "max": null
+          }
+        },
+        "setup": {
+          "us": [
+            {
+              "n": 1,
+              "x": 2,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 2,
+              "x": 21.2,
+              "y": 95,
+              "ball": true
+            },
+            {
+              "n": 3,
+              "x": 40.4,
+              "y": 95,
+              "ball": true
+            },
+            {
+              "n": 4,
+              "x": 59.599999999999994,
+              "y": 95,
+              "ball": true
+            },
+            {
+              "n": 5,
+              "x": 78.8,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 6,
+              "x": 98,
+              "y": 95,
+              "ball": true
+            }
+          ],
+          "them": [
+            {
+              "n": 1,
+              "x": 2,
+              "y": 5,
+              "ball": true
+            },
+            {
+              "n": 2,
+              "x": 21.2,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 3,
+              "x": 40.4,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 4,
+              "x": 59.599999999999994,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 5,
+              "x": 78.8,
+              "y": 5,
+              "ball": true
+            },
+            {
+              "n": 6,
+              "x": 98,
+              "y": 5,
+              "ball": false
+            }
+          ],
+          "balls": []
+        },
+        "steps": [
+          {
+            "label": "Loaded players take the line",
+            "summary": "to the line",
+            "dur": 1,
+            "moves": [
+              {
+                "team": "us",
+                "n": 2,
+                "to": [
+                  25,
+                  58
+                ]
+              },
+              {
+                "team": "us",
+                "n": 3,
+                "to": [
+                  41.666666666666664,
+                  58
+                ]
+              },
+              {
+                "team": "us",
+                "n": 4,
+                "to": [
+                  58.333333333333336,
+                  58
+                ]
+              },
+              {
+                "team": "us",
+                "n": 6,
+                "to": [
+                  75,
+                  58
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Two throw; two hold as cover",
+            "summary": "1 pump fake · throw at 5",
+            "dur": 1,
+            "throws": [
+              {
+                "from": {
+                  "team": "us",
+                  "n": 2
+                },
+                "to": {
+                  "team": "them",
+                  "n": 5
+                },
+                "outcome": "dodged",
+                "curve": -12
+              },
+              {
+                "from": {
+                  "team": "us",
+                  "n": 4
+                },
+                "to": {
+                  "team": "them",
+                  "n": 5
+                },
+                "outcome": "dodged",
+                "curve": 12
+              }
+            ],
+            "fakes": [
+              {
+                "team": "us",
+                "n": 3,
+                "reps": 1
+              },
+              {
+                "team": "us",
+                "n": 6,
+                "reps": 1
+              }
+            ],
+            "dodges": [
+              {
+                "team": "them",
+                "n": 5
+              },
+              {
+                "team": "them",
+                "n": 5
+              }
+            ]
+          },
+          {
+            "label": "Throwers retreat under cover",
+            "summary": "fall back · 1 pump fake",
+            "dur": 1,
+            "moves": [
+              {
+                "team": "us",
+                "n": 2,
+                "to": [
+                  25,
+                  95
+                ]
+              },
+              {
+                "team": "us",
+                "n": 4,
+                "to": [
+                  58.333333333333336,
+                  95
+                ]
+              }
+            ],
+            "fakes": [
+              {
+                "team": "us",
+                "n": 3,
+                "reps": 1
+              },
+              {
+                "team": "us",
+                "n": 6,
+                "reps": 1
+              }
+            ]
+          },
+          {
+            "label": "Cover players retreat",
+            "summary": "fall back",
+            "dur": 1,
+            "moves": [
+              {
+                "team": "us",
+                "n": 3,
+                "to": [
+                  41.666666666666664,
+                  95
+                ]
+              },
+              {
+                "team": "us",
+                "n": 6,
+                "to": [
+                  75,
+                  95
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "model": "Qwen3-Coder-Next-4bit",
+      "endpoint": "http://100.71.215.30:8000/v1",
+      "milliseconds": 4409,
+      "attempts": [
+        {
+          "text": "[Play \"Cover and Retreat\"]\n[Players \"6\"]\n[Ruleset \"usad-foam-2026\"]\n[AdaptedFrom \"british-cloth-5ball\"]\n[RequiresPlayers \"U:4-6 T:1-6\"]\n[RequiresBalls \"U:4 T:0-2\"]\n[Burden \"us\"]\n[ThrowClock \"3+\"]\n[Blocking \"allowed\"]\n[OpponentState \"holding\"]\n[Balls \"U:2346 T:15\"]\n\n1. {Loaded players take the line} :1 U2346-line\n2. {Two throw; two hold as cover} :1 U2@T5% U4@T5% U36?\n3. {Throwers retreat under cover} :1 U24-back U36?\n4. {Cover players retreat} :1 U36-back",
+          "milliseconds": 4409,
+          "usage": {
+            "prompt_tokens": 6246,
+            "completion_tokens": 188,
+            "total_tokens": 6434,
+            "input_tokens": 6246,
+            "output_tokens": 188,
+            "prompt_tokens_details": {
+              "cached_tokens": 4096
+            },
+            "total_time": 4.38
+          },
+          "finishReason": "stop"
+        }
+      ],
+      "semantics": {
+        "passed": true,
+        "checks": [
+          {
+            "name": "players per side",
+            "pass": true
+          },
+          {
+            "name": "us starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "them starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "exact throwers, targets and outcomes; no extra throws",
+            "pass": true
+          },
+          {
+            "name": "volley releases together",
+            "pass": true
+          },
+          {
+            "name": "us no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "them no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "throwers retreat before cover players",
+            "pass": true
+          },
+          {
+            "name": "all holders advance before release",
+            "pass": true
+          },
+          {
+            "name": "cover players fake on release and hold line through thrower retreat",
+            "pass": true
+          },
+          {
+            "name": "no unrequested fakes or repetitions",
+            "pass": true
+          },
+          {
+            "name": "no unrequested blocks",
+            "pass": true
+          },
+          {
+            "name": "no unrequested catches",
+            "pass": true
+          },
+          {
+            "name": "no unrequested grabs",
+            "pass": true
+          },
+          {
+            "name": "no unrequested returns",
+            "pass": true
+          },
+          {
+            "name": "no unrequested outs",
+            "pass": true
+          },
+          {
+            "name": "exact requested passes only",
+            "pass": true
+          },
+          {
+            "name": "condition livePlayers",
+            "pass": true
+          },
+          {
+            "name": "condition balls",
+            "pass": true
+          },
+          {
+            "name": "condition burden",
+            "pass": true
+          },
+          {
+            "name": "condition blocking",
+            "pass": true
+          },
+          {
+            "name": "condition opponentState",
+            "pass": true
+          },
+          {
+            "name": "condition throwClock",
+            "pass": true
+          },
+          {
+            "name": "ruleset not invented or lost",
+            "pass": true
+          },
+          {
+            "name": "adaptedFrom not invented or lost",
+            "pass": true
+          }
+        ]
+      },
+      "originalSemantics": {
+        "passed": true,
+        "checks": [
+          {
+            "name": "players per side",
+            "pass": true
+          },
+          {
+            "name": "us starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "them starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "exact throwers, targets and outcomes; no extra throws",
+            "pass": true
+          },
+          {
+            "name": "volley releases together",
+            "pass": true
+          },
+          {
+            "name": "us no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "them no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "throwers retreat before cover players",
+            "pass": true
+          },
+          {
+            "name": "condition livePlayers",
+            "pass": true
+          },
+          {
+            "name": "condition balls",
+            "pass": true
+          },
+          {
+            "name": "condition burden",
+            "pass": true
+          },
+          {
+            "name": "condition throwClock",
+            "pass": true
+          },
+          {
+            "name": "condition blocking",
+            "pass": true
+          },
+          {
+            "name": "condition opponentState",
+            "pass": true
+          },
+          {
+            "name": "ruleset not invented or lost",
+            "pass": true
+          },
+          {
+            "name": "adaptedFrom not invented or lost",
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "no-blocking-counter",
+      "description": "Six a side. No blocking is allowed. Our only loaded player is 2; their only loaded player is 5. Their 5 goes to the line, then throws at our 2 who dodges without using a ball to block. On the next beat, while their 5 retreats to deep, our 2 advances to deep and throws at their 5, hitting them. Require at least one live player and one held ball on our side, and opponent state attacking. Do not move anyone else.",
+      "dbn": "[Play \"Cover and Counter\"]\n[Players \"6\"]\n[Ruleset \"usad-foam-2026\"]\n[RequiresPlayers \"U:1+ T:1\"]\n[RequiresBalls \"U:1 T:1\"]\n[Blocking \"no-blocking\"]\n[OpponentState \"attacking\"]\n[Balls \"U:2 T:5\"]\n\n1. {Their loaded player takes the line} :1  T5-line T5@U2%\n2. {Their player retreats while we advance and hit} :1.2  T5-deep U2-deep U2@T5!",
+      "play": {
+        "id": "cover-and-counter",
+        "name": "Cover and Counter",
+        "ruleset": "usad-foam-2026",
+        "conditions": {
+          "livePlayers": {
+            "us": {
+              "min": 1,
+              "max": null
+            },
+            "them": {
+              "min": 1,
+              "max": 1
+            }
+          },
+          "balls": {
+            "us": {
+              "min": 1,
+              "max": 1
+            },
+            "them": {
+              "min": 1,
+              "max": 1
+            }
+          },
+          "blocking": "no-blocking",
+          "opponentState": "attacking"
+        },
+        "setup": {
+          "us": [
+            {
+              "n": 1,
+              "x": 2,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 2,
+              "x": 21.2,
+              "y": 95,
+              "ball": true
+            },
+            {
+              "n": 3,
+              "x": 40.4,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 4,
+              "x": 59.599999999999994,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 5,
+              "x": 78.8,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 6,
+              "x": 98,
+              "y": 95,
+              "ball": false
+            }
+          ],
+          "them": [
+            {
+              "n": 1,
+              "x": 2,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 2,
+              "x": 21.2,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 3,
+              "x": 40.4,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 4,
+              "x": 59.599999999999994,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 5,
+              "x": 78.8,
+              "y": 5,
+              "ball": true
+            },
+            {
+              "n": 6,
+              "x": 98,
+              "y": 5,
+              "ball": false
+            }
+          ],
+          "balls": []
+        },
+        "steps": [
+          {
+            "label": "Their loaded player takes the line",
+            "summary": "to the line · throw at 2",
+            "dur": 1,
+            "moves": [
+              {
+                "team": "them",
+                "n": 5,
+                "to": [
+                  78.8,
+                  42
+                ]
+              }
+            ],
+            "throws": [
+              {
+                "from": {
+                  "team": "them",
+                  "n": 5
+                },
+                "to": {
+                  "team": "us",
+                  "n": 2
+                },
+                "outcome": "dodged",
+                "curve": 14
+              }
+            ],
+            "dodges": [
+              {
+                "team": "us",
+                "n": 2
+              }
+            ]
+          },
+          {
+            "label": "Their player retreats while we advance and hit",
+            "summary": "to deep · throw at 5",
+            "dur": 1.2,
+            "moves": [
+              {
+                "team": "them",
+                "n": 5,
+                "to": [
+                  78.8,
+                  25
+                ]
+              },
+              {
+                "team": "us",
+                "n": 2,
+                "to": [
+                  21.2,
+                  75
+                ]
+              }
+            ],
+            "throws": [
+              {
+                "from": {
+                  "team": "us",
+                  "n": 2
+                },
+                "to": {
+                  "team": "them",
+                  "n": 5
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "model": "Qwen3-Coder-Next-4bit",
+      "endpoint": "http://100.71.215.30:8000/v1",
+      "milliseconds": 3650,
+      "attempts": [
+        {
+          "text": "[Play \"Cover and Counter\"]\n[Players \"6\"]\n[Ruleset \"usad-foam-2026\"]\n[RequiresPlayers \"U:1+ T:1\"]\n[RequiresBalls \"U:1 T:1\"]\n[Blocking \"no-blocking\"]\n[OpponentState \"attacking\"]\n[Balls \"U:2 T:5\"]\n\n1. {Their loaded player takes the line} :1  T5-line T5@U2%\n2. {Their player retreats while we advance and hit} :1.2  T5-deep U2-deep U2@T5!",
+          "milliseconds": 3650,
+          "usage": {
+            "prompt_tokens": 6164,
+            "completion_tokens": 129,
+            "total_tokens": 6293,
+            "input_tokens": 6164,
+            "output_tokens": 129,
+            "prompt_tokens_details": {
+              "cached_tokens": 4096
+            },
+            "total_time": 3.53
+          },
+          "finishReason": "stop"
+        }
+      ],
+      "semantics": {
+        "passed": false,
+        "checks": [
+          {
+            "name": "players per side",
+            "pass": true
+          },
+          {
+            "name": "us starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "them starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "exact throwers, targets and outcomes; no extra throws",
+            "pass": true
+          },
+          {
+            "name": "response happens after the incoming throw",
+            "pass": true
+          },
+          {
+            "name": "attackers approach before incoming throw",
+            "pass": false
+          },
+          {
+            "name": "us moves in the required direction during counter",
+            "pass": true
+          },
+          {
+            "name": "them moves in the required direction during counter",
+            "pass": true
+          },
+          {
+            "name": "us no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "them no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "no blocking actions",
+            "pass": true
+          },
+          {
+            "name": "no unrequested fakes or repetitions",
+            "pass": true
+          },
+          {
+            "name": "no unrequested blocks",
+            "pass": true
+          },
+          {
+            "name": "no unrequested catches",
+            "pass": true
+          },
+          {
+            "name": "no unrequested grabs",
+            "pass": true
+          },
+          {
+            "name": "no unrequested returns",
+            "pass": true
+          },
+          {
+            "name": "no unrequested outs",
+            "pass": true
+          },
+          {
+            "name": "exact requested passes only",
+            "pass": true
+          },
+          {
+            "name": "condition livePlayers",
+            "pass": false
+          },
+          {
+            "name": "condition balls",
+            "pass": false
+          },
+          {
+            "name": "condition blocking",
+            "pass": true
+          },
+          {
+            "name": "condition opponentState",
+            "pass": true
+          },
+          {
+            "name": "ruleset not invented or lost",
+            "pass": false
+          },
+          {
+            "name": "adaptedFrom not invented or lost",
+            "pass": true
+          }
+        ]
+      },
+      "originalSemantics": {
+        "passed": false,
+        "checks": [
+          {
+            "name": "players per side",
+            "pass": true
+          },
+          {
+            "name": "us starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "them starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "exact throwers, targets and outcomes; no extra throws",
+            "pass": true
+          },
+          {
+            "name": "response happens after the incoming throw",
+            "pass": true
+          },
+          {
+            "name": "us moves during counter",
+            "pass": true
+          },
+          {
+            "name": "them moves during counter",
+            "pass": true
+          },
+          {
+            "name": "us no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "them no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "no blocking actions",
+            "pass": true
+          },
+          {
+            "name": "condition livePlayers",
+            "pass": false
+          },
+          {
+            "name": "condition balls",
+            "pass": false
+          },
+          {
+            "name": "condition blocking",
+            "pass": true
+          },
+          {
+            "name": "condition opponentState",
+            "pass": true
+          },
+          {
+            "name": "ruleset not invented or lost",
+            "pass": false
+          },
+          {
+            "name": "adaptedFrom not invented or lost",
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "pass-then-throw",
+      "description": "Eight a side. Start with a ball at our 4 and one at their 3. Our 4 passes to our 6. Only after receiving that pass does our 6 step to the line. On the following beat our 6 throws at their 3, who dodges. Our 4 does not throw or move; nobody else moves. Name this Wing handoff.",
+      "dbn": "[Play \"Wing handoff\"]\n[Badge \"8-player\"]\n[Call \"Wing handoff\"]\n[Balls \"U:4 T:3\"]\n\n1. {Our 4 passes to our 6} :1  U4>U6\n2. {Our 6 steps to the line} :1  U6-line\n3. {Our 6 throws at their 3, who dodges} :1  U6@T3%",
+      "play": {
+        "id": "wing-handoff",
+        "name": "Wing handoff",
+        "badge": "8-player",
+        "call": "\"Wing handoff\"",
+        "setup": {
+          "us": [
+            {
+              "n": 1,
+              "x": 2,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 2,
+              "x": 15.714285714285714,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 3,
+              "x": 29.428571428571427,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 4,
+              "x": 43.14285714285714,
+              "y": 95,
+              "ball": true
+            },
+            {
+              "n": 5,
+              "x": 56.857142857142854,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 6,
+              "x": 70.57142857142857,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 7,
+              "x": 84.28571428571428,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 8,
+              "x": 98,
+              "y": 95,
+              "ball": false
+            }
+          ],
+          "them": [
+            {
+              "n": 1,
+              "x": 2,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 2,
+              "x": 15.714285714285714,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 3,
+              "x": 29.428571428571427,
+              "y": 5,
+              "ball": true
+            },
+            {
+              "n": 4,
+              "x": 43.14285714285714,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 5,
+              "x": 56.857142857142854,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 6,
+              "x": 70.57142857142857,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 7,
+              "x": 84.28571428571428,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 8,
+              "x": 98,
+              "y": 5,
+              "ball": false
+            }
+          ],
+          "balls": []
+        },
+        "steps": [
+          {
+            "label": "Our 4 passes to our 6",
+            "summary": "pass",
+            "dur": 1,
+            "passes": [
+              {
+                "from": {
+                  "team": "us",
+                  "n": 4
+                },
+                "to": {
+                  "team": "us",
+                  "n": 6
+                }
+              }
+            ]
+          },
+          {
+            "label": "Our 6 steps to the line",
+            "summary": "to the line",
+            "dur": 1,
+            "moves": [
+              {
+                "team": "us",
+                "n": 6,
+                "to": [
+                  70.57142857142857,
+                  58
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Our 6 throws at their 3, who dodges",
+            "summary": "throw at 3",
+            "dur": 1,
+            "throws": [
+              {
+                "from": {
+                  "team": "us",
+                  "n": 6
+                },
+                "to": {
+                  "team": "them",
+                  "n": 3
+                },
+                "outcome": "dodged",
+                "curve": 14
+              }
+            ],
+            "dodges": [
+              {
+                "team": "them",
+                "n": 3
+              }
+            ]
+          }
+        ]
+      },
+      "model": "Qwen3-Coder-Next-4bit",
+      "endpoint": "http://100.71.215.30:8000/v1",
+      "milliseconds": 3057,
+      "attempts": [
+        {
+          "text": "[Play \"Wing handoff\"]\n[Badge \"8-player\"]\n[Call \"Wing handoff\"]\n[Balls \"U:4 T:3\"]\n\n1. {Our 4 passes to our 6} :1  U4>U6\n2. {Our 6 steps to the line} :1  U6-line\n3. {Our 6 throws at their 3, who dodges} :1  U6@T3%",
+          "milliseconds": 3056,
+          "usage": {
+            "prompt_tokens": 6138,
+            "completion_tokens": 96,
+            "total_tokens": 6234,
+            "input_tokens": 6138,
+            "output_tokens": 96,
+            "prompt_tokens_details": {
+              "cached_tokens": 4096
+            },
+            "total_time": 3.03
+          },
+          "finishReason": "stop"
+        }
+      ],
+      "semantics": {
+        "passed": true,
+        "checks": [
+          {
+            "name": "players per side",
+            "pass": true
+          },
+          {
+            "name": "us starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "them starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "exact throwers, targets and outcomes; no extra throws",
+            "pass": true
+          },
+          {
+            "name": "us no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "them no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "pass then advance then throw on the following beat",
+            "pass": true
+          },
+          {
+            "name": "no unrequested fakes or repetitions",
+            "pass": true
+          },
+          {
+            "name": "no unrequested blocks",
+            "pass": true
+          },
+          {
+            "name": "no unrequested catches",
+            "pass": true
+          },
+          {
+            "name": "no unrequested grabs",
+            "pass": true
+          },
+          {
+            "name": "no unrequested returns",
+            "pass": true
+          },
+          {
+            "name": "no unrequested outs",
+            "pass": true
+          },
+          {
+            "name": "exact requested passes only",
+            "pass": true
+          },
+          {
+            "name": "ruleset not invented or lost",
+            "pass": true
+          },
+          {
+            "name": "adaptedFrom not invented or lost",
+            "pass": true
+          }
+        ]
+      },
+      "originalSemantics": {
+        "passed": true,
+        "checks": [
+          {
+            "name": "players per side",
+            "pass": true
+          },
+          {
+            "name": "us starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "them starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "exact throwers, targets and outcomes; no extra throws",
+            "pass": true
+          },
+          {
+            "name": "us no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "them no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "pass then advance then throw",
+            "pass": true
+          },
+          {
+            "name": "ruleset not invented or lost",
+            "pass": true
+          },
+          {
+            "name": "adaptedFrom not invented or lost",
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "away-revision",
+      "description": "Keep everything the same, including Maya as our counter-thrower and the counter happening during their retreat. Change only Maya's target from their 4 to their 2. Maya still hits. Their opening throw is still their 4 at our 2, dodged.",
+      "dbn": "[Play \"Away\"]\n[Badge \"3-ball defense\"]\n[Call \"Away, Maya\"]\n[Desc \"We hold balls at 4, 5 and 6; they hold 2, 4 and 6. Their loaded attackers come to the line; their 4 fakes once, then throws at our 2 (dodged). As all three attackers fall back to deep, our three holders step up halfway (deep) and Maya, our 6, hits their 2 on the run.\"]\n[Balls \"U:456 T:246\"]\n\n1. {Their loaded attackers take the line; their 4 fakes once} :1  T246-line T4?\n2. {Their 4 throws at our 2, who dodges} :1  T4@U2%\n3. {Their attackers fall back to deep; our holders step up halfway; Maya hits their 2 on the run} :1.2  T246-deep U456-deep U6@T2!",
+      "play": {
+        "id": "away",
+        "name": "Away",
+        "badge": "3-ball defense",
+        "call": "\"Away, Maya\"",
+        "desc": "We hold balls at 4, 5 and 6; they hold 2, 4 and 6. Their loaded attackers come to the line; their 4 fakes once, then throws at our 2 (dodged). As all three attackers fall back to deep, our three holders step up halfway (deep) and Maya, our 6, hits their 2 on the run.",
+        "setup": {
+          "us": [
+            {
+              "n": 1,
+              "x": 2,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 2,
+              "x": 15.714285714285714,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 3,
+              "x": 29.428571428571427,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 4,
+              "x": 43.14285714285714,
+              "y": 95,
+              "ball": true
+            },
+            {
+              "n": 5,
+              "x": 56.857142857142854,
+              "y": 95,
+              "ball": true
+            },
+            {
+              "n": 6,
+              "x": 70.57142857142857,
+              "y": 95,
+              "ball": true
+            },
+            {
+              "n": 7,
+              "x": 84.28571428571428,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 8,
+              "x": 98,
+              "y": 95,
+              "ball": false
+            }
+          ],
+          "them": [
+            {
+              "n": 1,
+              "x": 2,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 2,
+              "x": 15.714285714285714,
+              "y": 5,
+              "ball": true
+            },
+            {
+              "n": 3,
+              "x": 29.428571428571427,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 4,
+              "x": 43.14285714285714,
+              "y": 5,
+              "ball": true
+            },
+            {
+              "n": 5,
+              "x": 56.857142857142854,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 6,
+              "x": 70.57142857142857,
+              "y": 5,
+              "ball": true
+            },
+            {
+              "n": 7,
+              "x": 84.28571428571428,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 8,
+              "x": 98,
+              "y": 5,
+              "ball": false
+            }
+          ],
+          "balls": []
+        },
+        "steps": [
+          {
+            "label": "Their loaded attackers take the line; their 4 fakes once",
+            "summary": "to the line · 1 pump fake",
+            "dur": 1,
+            "moves": [
+              {
+                "team": "them",
+                "n": 2,
+                "to": [
+                  25,
+                  42
+                ]
+              },
+              {
+                "team": "them",
+                "n": 4,
+                "to": [
+                  50,
+                  42
+                ]
+              },
+              {
+                "team": "them",
+                "n": 6,
+                "to": [
+                  75,
+                  42
+                ]
+              }
+            ],
+            "fakes": [
+              {
+                "team": "them",
+                "n": 4,
+                "reps": 1
+              }
+            ]
+          },
+          {
+            "label": "Their 4 throws at our 2, who dodges",
+            "summary": "throw at 2",
+            "dur": 1,
+            "throws": [
+              {
+                "from": {
+                  "team": "them",
+                  "n": 4
+                },
+                "to": {
+                  "team": "us",
+                  "n": 2
+                },
+                "outcome": "dodged",
+                "curve": 14
+              }
+            ],
+            "dodges": [
+              {
+                "team": "us",
+                "n": 2
+              }
+            ]
+          },
+          {
+            "label": "Their attackers fall back to deep; our holders step up halfway; Maya hits their 2 on the run",
+            "summary": "to deep · throw at 2",
+            "dur": 1.2,
+            "moves": [
+              {
+                "team": "them",
+                "n": 2,
+                "to": [
+                  25,
+                  25
+                ]
+              },
+              {
+                "team": "them",
+                "n": 4,
+                "to": [
+                  50,
+                  25
+                ]
+              },
+              {
+                "team": "them",
+                "n": 6,
+                "to": [
+                  75,
+                  25
+                ]
+              },
+              {
+                "team": "us",
+                "n": 4,
+                "to": [
+                  10,
+                  75
+                ]
+              },
+              {
+                "team": "us",
+                "n": 5,
+                "to": [
+                  50,
+                  75
+                ]
+              },
+              {
+                "team": "us",
+                "n": 6,
+                "to": [
+                  90,
+                  75
+                ]
+              }
+            ],
+            "throws": [
+              {
+                "from": {
+                  "team": "us",
+                  "n": 6
+                },
+                "to": {
+                  "team": "them",
+                  "n": 2
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "model": "Qwen3-Coder-Next-4bit",
+      "endpoint": "http://100.71.215.30:8000/v1",
+      "milliseconds": 4978,
+      "attempts": [
+        {
+          "text": "[Play \"Away\"]\n[Badge \"3-ball defense\"]\n[Call \"Away, Maya\"]\n[Desc \"We hold balls at 4, 5 and 6; they hold 2, 4 and 6. Their loaded attackers come to the line; their 4 fakes once, then throws at our 2 (dodged). As all three attackers fall back to deep, our three holders step up halfway (deep) and Maya, our 6, hits their 2 on the run.\"]\n[Balls \"U:456 T:246\"]\n\n1. {Their loaded attackers take the line; their 4 fakes once} :1  T246-line T4?\n2. {Their 4 throws at our 2, who dodges} :1  T4@U2%\n3. {Their attackers fall back to deep; our holders step up halfway; Maya hits their 2 on the run} :1.2  T246-deep U456-deep U6@T2!",
+          "milliseconds": 4977,
+          "usage": {
+            "prompt_tokens": 6340,
+            "completion_tokens": 220,
+            "total_tokens": 6560,
+            "input_tokens": 6340,
+            "output_tokens": 220,
+            "prompt_tokens_details": {
+              "cached_tokens": 4096
+            },
+            "total_time": 4.95
+          },
+          "finishReason": "stop"
+        }
+      ],
+      "semantics": {
+        "passed": true,
+        "checks": [
+          {
+            "name": "players per side",
+            "pass": true
+          },
+          {
+            "name": "us starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "them starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "exact throwers, targets and outcomes; no extra throws",
+            "pass": true
+          },
+          {
+            "name": "response happens after the incoming throw",
+            "pass": true
+          },
+          {
+            "name": "attackers approach before incoming throw",
+            "pass": true
+          },
+          {
+            "name": "us moves in the required direction during counter",
+            "pass": true
+          },
+          {
+            "name": "them moves in the required direction during counter",
+            "pass": true
+          },
+          {
+            "name": "us no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "them no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "no unrequested fakes or repetitions",
+            "pass": true
+          },
+          {
+            "name": "no unrequested blocks",
+            "pass": true
+          },
+          {
+            "name": "no unrequested catches",
+            "pass": true
+          },
+          {
+            "name": "no unrequested grabs",
+            "pass": true
+          },
+          {
+            "name": "no unrequested returns",
+            "pass": true
+          },
+          {
+            "name": "no unrequested outs",
+            "pass": true
+          },
+          {
+            "name": "exact requested passes only",
+            "pass": true
+          },
+          {
+            "name": "ruleset not invented or lost",
+            "pass": true
+          },
+          {
+            "name": "adaptedFrom not invented or lost",
+            "pass": true
+          },
+          {
+            "name": "revision preserves everything except requested target and descriptive wording",
+            "pass": true
+          }
+        ]
+      },
+      "originalSemantics": {
+        "passed": true,
+        "checks": [
+          {
+            "name": "players per side",
+            "pass": true
+          },
+          {
+            "name": "us starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "them starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "exact throwers, targets and outcomes; no extra throws",
+            "pass": true
+          },
+          {
+            "name": "response happens after the incoming throw",
+            "pass": true
+          },
+          {
+            "name": "us moves during counter",
+            "pass": true
+          },
+          {
+            "name": "them moves during counter",
+            "pass": true
+          },
+          {
+            "name": "ruleset not invented or lost",
+            "pass": true
+          },
+          {
+            "name": "adaptedFrom not invented or lost",
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "wing-response-six",
+      "description": "We have six on each side. Ours 1, 3 and 6 have balls, theirs 2 and 4 have balls. Bring their two loaded players up to the line first. Then their 2 takes a shot at our 6 and misses because 6 dodges. After that shot, both attackers backpedal to deep. During that backpedal our three loaded players move to deep and our 1, not our 3 or 6, hits their 2. Everything else stays put. Call it Wing response.",
+      "dbn": "[Play \"Wing response\"]\n[Players \"6\"]\n[Balls \"U:136 T:24\"]\n\n1. {Their loaded players take the line} :1  T24-line\n2. {Their 2 throws at our 6 and misses} :1  T2@U6%\n3. {Their attackers backpedal to deep; our three loaded players move to deep; our 1 hits their 2} :1.2  T24-deep U136-deep U1@T2!",
+      "play": {
+        "id": "wing-response",
+        "name": "Wing response",
+        "setup": {
+          "us": [
+            {
+              "n": 1,
+              "x": 2,
+              "y": 95,
+              "ball": true
+            },
+            {
+              "n": 2,
+              "x": 21.2,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 3,
+              "x": 40.4,
+              "y": 95,
+              "ball": true
+            },
+            {
+              "n": 4,
+              "x": 59.599999999999994,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 5,
+              "x": 78.8,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 6,
+              "x": 98,
+              "y": 95,
+              "ball": true
+            }
+          ],
+          "them": [
+            {
+              "n": 1,
+              "x": 2,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 2,
+              "x": 21.2,
+              "y": 5,
+              "ball": true
+            },
+            {
+              "n": 3,
+              "x": 40.4,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 4,
+              "x": 59.599999999999994,
+              "y": 5,
+              "ball": true
+            },
+            {
+              "n": 5,
+              "x": 78.8,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 6,
+              "x": 98,
+              "y": 5,
+              "ball": false
+            }
+          ],
+          "balls": []
+        },
+        "steps": [
+          {
+            "label": "Their loaded players take the line",
+            "summary": "to the line",
+            "dur": 1,
+            "moves": [
+              {
+                "team": "them",
+                "n": 2,
+                "to": [
+                  25,
+                  42
+                ]
+              },
+              {
+                "team": "them",
+                "n": 4,
+                "to": [
+                  75,
+                  42
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Their 2 throws at our 6 and misses",
+            "summary": "throw at 6",
+            "dur": 1,
+            "throws": [
+              {
+                "from": {
+                  "team": "them",
+                  "n": 2
+                },
+                "to": {
+                  "team": "us",
+                  "n": 6
+                },
+                "outcome": "dodged",
+                "curve": 14
+              }
+            ],
+            "dodges": [
+              {
+                "team": "us",
+                "n": 6
+              }
+            ]
+          },
+          {
+            "label": "Their attackers backpedal to deep; our three loaded players move to deep; our 1 hits their 2",
+            "summary": "to deep · throw at 2",
+            "dur": 1.2,
+            "moves": [
+              {
+                "team": "them",
+                "n": 2,
+                "to": [
+                  25,
+                  25
+                ]
+              },
+              {
+                "team": "them",
+                "n": 4,
+                "to": [
+                  75,
+                  25
+                ]
+              },
+              {
+                "team": "us",
+                "n": 1,
+                "to": [
+                  10,
+                  75
+                ]
+              },
+              {
+                "team": "us",
+                "n": 3,
+                "to": [
+                  50,
+                  75
+                ]
+              },
+              {
+                "team": "us",
+                "n": 6,
+                "to": [
+                  90,
+                  75
+                ]
+              }
+            ],
+            "throws": [
+              {
+                "from": {
+                  "team": "us",
+                  "n": 1
+                },
+                "to": {
+                  "team": "them",
+                  "n": 2
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "model": "Qwen3-Coder-Next-4bit",
+      "endpoint": "http://100.71.215.30:8000/v1",
+      "milliseconds": 4685,
+      "attempts": [
+        {
+          "text": "[Play \"Wing response\"]\n[Players \"6\"]\n[Balls \"U:136 T:24\"]\n\n1. {Their loaded players take the line} :1  T24-line\n2. {Their 2 throws at our 6 and misses} :1  T2@U6%\n3. {Their attackers backpedal to deep; our three loaded players move to deep; our 1 hits their 2} :1.2  T24-deep U136-deep U1@T2!",
+          "milliseconds": 4682,
+          "usage": {
+            "prompt_tokens": 6171,
+            "completion_tokens": 115,
+            "total_tokens": 6286,
+            "input_tokens": 6171,
+            "output_tokens": 115,
+            "prompt_tokens_details": {
+              "cached_tokens": 4096
+            },
+            "total_time": 4.53
+          },
+          "finishReason": "stop"
+        }
+      ],
+      "semantics": {
+        "passed": true,
+        "checks": [
+          {
+            "name": "players per side",
+            "pass": true
+          },
+          {
+            "name": "us starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "them starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "exact throwers, targets and outcomes; no extra throws",
+            "pass": true
+          },
+          {
+            "name": "response happens after the incoming throw",
+            "pass": true
+          },
+          {
+            "name": "attackers approach before incoming throw",
+            "pass": true
+          },
+          {
+            "name": "us moves in the required direction during counter",
+            "pass": true
+          },
+          {
+            "name": "them moves in the required direction during counter",
+            "pass": true
+          },
+          {
+            "name": "us no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "them no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "no unrequested fakes or repetitions",
+            "pass": true
+          },
+          {
+            "name": "no unrequested blocks",
+            "pass": true
+          },
+          {
+            "name": "no unrequested catches",
+            "pass": true
+          },
+          {
+            "name": "no unrequested grabs",
+            "pass": true
+          },
+          {
+            "name": "no unrequested returns",
+            "pass": true
+          },
+          {
+            "name": "no unrequested outs",
+            "pass": true
+          },
+          {
+            "name": "exact requested passes only",
+            "pass": true
+          },
+          {
+            "name": "ruleset not invented or lost",
+            "pass": true
+          },
+          {
+            "name": "adaptedFrom not invented or lost",
+            "pass": true
+          }
+        ]
+      },
+      "originalSemantics": {
+        "passed": true,
+        "checks": [
+          {
+            "name": "players per side",
+            "pass": true
+          },
+          {
+            "name": "us starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "them starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "exact throwers, targets and outcomes; no extra throws",
+            "pass": true
+          },
+          {
+            "name": "response happens after the incoming throw",
+            "pass": true
+          },
+          {
+            "name": "us moves during counter",
+            "pass": true
+          },
+          {
+            "name": "them moves during counter",
+            "pass": true
+          },
+          {
+            "name": "us no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "them no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "ruleset not invented or lost",
+            "pass": true
+          },
+          {
+            "name": "adaptedFrom not invented or lost",
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "left-right-volley",
+      "description": "Eight players a side. Our 2, 5 and 7 hold the balls. Their 1 and 8 have balls and stay put throughout. Our three holders meet in a huddle, then spread to the line, then each makes one pump fake at the same time. On the next beat only our 2 and 7 throw at their 6 together and both shots are dodged. Our 5 keeps the ball. Nobody else moves or throws. Name it Left-right volley.",
+      "dbn": "[Play \"Left-right volley\"]\n[Badge \"3-ball attack\"]\n[Call \"Left-right\"]\n[Desc \"Our three ball-holders meet in a huddle, fan to the line, pump fake together, then 2 and 7 throw at their 6 simultaneously — both dodged. 5 keeps the ball; 1 and 8 stay put.\"]\n[Balls \"U:257 T:18\"]\n\n1. {Our three holders meet in a huddle} :0.8  U257-huddle\n2. {Our three holders spread to the line} :0.9  U257-line\n3. {Each makes one pump fake at the same time} :1.0  U257?\n4. {2 and 7 throw at 6; both dodged; 5 keeps the ball} :1.1  U2@T6% U7@T6%",
+      "play": {
+        "id": "left-right-volley",
+        "name": "Left-right volley",
+        "badge": "3-ball attack",
+        "call": "\"Left-right\"",
+        "desc": "Our three ball-holders meet in a huddle, fan to the line, pump fake together, then 2 and 7 throw at their 6 simultaneously — both dodged. 5 keeps the ball; 1 and 8 stay put.",
+        "setup": {
+          "us": [
+            {
+              "n": 1,
+              "x": 2,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 2,
+              "x": 15.714285714285714,
+              "y": 95,
+              "ball": true
+            },
+            {
+              "n": 3,
+              "x": 29.428571428571427,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 4,
+              "x": 43.14285714285714,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 5,
+              "x": 56.857142857142854,
+              "y": 95,
+              "ball": true
+            },
+            {
+              "n": 6,
+              "x": 70.57142857142857,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 7,
+              "x": 84.28571428571428,
+              "y": 95,
+              "ball": true
+            },
+            {
+              "n": 8,
+              "x": 98,
+              "y": 95,
+              "ball": false
+            }
+          ],
+          "them": [
+            {
+              "n": 1,
+              "x": 2,
+              "y": 5,
+              "ball": true
+            },
+            {
+              "n": 2,
+              "x": 15.714285714285714,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 3,
+              "x": 29.428571428571427,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 4,
+              "x": 43.14285714285714,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 5,
+              "x": 56.857142857142854,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 6,
+              "x": 70.57142857142857,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 7,
+              "x": 84.28571428571428,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 8,
+              "x": 98,
+              "y": 5,
+              "ball": true
+            }
+          ],
+          "balls": []
+        },
+        "steps": [
+          {
+            "label": "Our three holders meet in a huddle",
+            "summary": "parley: call play and choose target",
+            "dur": 0.8,
+            "moves": [
+              {
+                "team": "us",
+                "n": 2,
+                "to": [
+                  43.5,
+                  87
+                ]
+              },
+              {
+                "team": "us",
+                "n": 5,
+                "to": [
+                  50,
+                  87
+                ]
+              },
+              {
+                "team": "us",
+                "n": 7,
+                "to": [
+                  56.5,
+                  87
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Our three holders spread to the line",
+            "summary": "to the line",
+            "dur": 0.9,
+            "moves": [
+              {
+                "team": "us",
+                "n": 2,
+                "to": [
+                  25,
+                  58
+                ]
+              },
+              {
+                "team": "us",
+                "n": 5,
+                "to": [
+                  50,
+                  58
+                ]
+              },
+              {
+                "team": "us",
+                "n": 7,
+                "to": [
+                  75,
+                  58
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Each makes one pump fake at the same time",
+            "summary": "1 pump fake",
+            "dur": 1,
+            "fakes": [
+              {
+                "team": "us",
+                "n": 2,
+                "reps": 1
+              },
+              {
+                "team": "us",
+                "n": 5,
+                "reps": 1
+              },
+              {
+                "team": "us",
+                "n": 7,
+                "reps": 1
+              }
+            ]
+          },
+          {
+            "label": "2 and 7 throw at 6; both dodged; 5 keeps the ball",
+            "summary": "throw at 6",
+            "dur": 1.1,
+            "throws": [
+              {
+                "from": {
+                  "team": "us",
+                  "n": 2
+                },
+                "to": {
+                  "team": "them",
+                  "n": 6
+                },
+                "outcome": "dodged",
+                "curve": -12
+              },
+              {
+                "from": {
+                  "team": "us",
+                  "n": 7
+                },
+                "to": {
+                  "team": "them",
+                  "n": 6
+                },
+                "outcome": "dodged",
+                "curve": 12
+              }
+            ],
+            "dodges": [
+              {
+                "team": "them",
+                "n": 6
+              },
+              {
+                "team": "them",
+                "n": 6
+              }
+            ]
+          }
+        ]
+      },
+      "model": "Qwen3-Coder-Next-4bit",
+      "endpoint": "http://100.71.215.30:8000/v1",
+      "milliseconds": 4518,
+      "attempts": [
+        {
+          "text": "[Play \"Left-right volley\"]\n[Badge \"3-ball attack\"]\n[Call \"Left-right\"]\n[Desc \"Our three ball-holders meet in a huddle, fan to the line, pump fake together, then 2 and 7 throw at their 6 simultaneously — both dodged. 5 keeps the ball; 1 and 8 stay put.\"]\n[Balls \"U:257 T:18\"]\n\n1. {Our three holders meet in a huddle} :0.8  U257-huddle\n2. {Our three holders spread to the line} :0.9  U257-line\n3. {Each makes one pump fake at the same time} :1.0  U257?\n4. {2 and 7 throw at 6; both dodged; 5 keeps the ball} :1.1  U2@T6% U7@T6%",
+          "milliseconds": 4516,
+          "usage": {
+            "prompt_tokens": 6160,
+            "completion_tokens": 195,
+            "total_tokens": 6355,
+            "input_tokens": 6160,
+            "output_tokens": 195,
+            "prompt_tokens_details": {
+              "cached_tokens": 4096
+            },
+            "total_time": 4.37
+          },
+          "finishReason": "stop"
+        }
+      ],
+      "semantics": {
+        "passed": true,
+        "checks": [
+          {
+            "name": "players per side",
+            "pass": true
+          },
+          {
+            "name": "us starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "them starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "exact throwers, targets and outcomes; no extra throws",
+            "pass": true
+          },
+          {
+            "name": "volley releases together",
+            "pass": true
+          },
+          {
+            "name": "us no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "them no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "all holders fake once immediately before release",
+            "pass": true
+          },
+          {
+            "name": "gather then advance then fake",
+            "pass": true
+          },
+          {
+            "name": "no unrequested fakes or repetitions",
+            "pass": true
+          },
+          {
+            "name": "no unrequested blocks",
+            "pass": true
+          },
+          {
+            "name": "no unrequested catches",
+            "pass": true
+          },
+          {
+            "name": "no unrequested grabs",
+            "pass": true
+          },
+          {
+            "name": "no unrequested returns",
+            "pass": true
+          },
+          {
+            "name": "no unrequested outs",
+            "pass": true
+          },
+          {
+            "name": "exact requested passes only",
+            "pass": true
+          },
+          {
+            "name": "ruleset not invented or lost",
+            "pass": true
+          },
+          {
+            "name": "adaptedFrom not invented or lost",
+            "pass": true
+          }
+        ]
+      },
+      "originalSemantics": {
+        "passed": true,
+        "checks": [
+          {
+            "name": "players per side",
+            "pass": true
+          },
+          {
+            "name": "us starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "them starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "exact throwers, targets and outcomes; no extra throws",
+            "pass": true
+          },
+          {
+            "name": "volley releases together",
+            "pass": true
+          },
+          {
+            "name": "us no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "them no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "all holders fake once before release",
+            "pass": true
+          },
+          {
+            "name": "ruleset not invented or lost",
+            "pass": true
+          },
+          {
+            "name": "adaptedFrom not invented or lost",
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "short-clock-cover",
+      "description": "Six players a side, called Short clock cover. We hold balls at 1,2,6; they hold 4,5. Conditions: at least 3 live players on our side, exactly 3 balls held by us, burden on us, 2-4 seconds left on the clock, no blocking. Our 1,2,6 come up to the line. On the next beat our 1 and 6 throw together at their 4, who dodges; our 2 fakes but keeps the ball. Then 1 and 6 go back while 2 stays loaded at the line. Only in a later beat does 2 go back. Their players never move or attack. Do not claim a tournament ruleset.",
+      "dbn": "[Play \"Short clock cover\"]\n[Players \"6\"]\n[RequiresPlayers \"U:3+\"]\n[RequiresBalls \"U:3\"]\n[Burden \"us\"]\n[ThrowClock \"2-4\"]\n[Blocking \"no-blocking\"]\n[Balls \"U:126 T:45\"]\n\n1. {Our 1,2,6 come up to the line} :1  U126-line\n2. {1 and 6 throw at 4 (dodged); 2 fakes} :1  U1@T4% U6@T4% U2?\n3. {1 and 6 go back; 2 stays loaded at the line} :1  U16-back U2?\n4. {2 goes back} :1  U2-back",
+      "play": {
+        "id": "short-clock-cover",
+        "name": "Short clock cover",
+        "conditions": {
+          "livePlayers": {
+            "us": {
+              "min": 3,
+              "max": null
+            }
+          },
+          "balls": {
+            "us": {
+              "min": 3,
+              "max": 3
+            }
+          },
+          "burden": "us",
+          "blocking": "no-blocking",
+          "throwClock": {
+            "min": 2,
+            "max": 4
+          }
+        },
+        "setup": {
+          "us": [
+            {
+              "n": 1,
+              "x": 2,
+              "y": 95,
+              "ball": true
+            },
+            {
+              "n": 2,
+              "x": 21.2,
+              "y": 95,
+              "ball": true
+            },
+            {
+              "n": 3,
+              "x": 40.4,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 4,
+              "x": 59.599999999999994,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 5,
+              "x": 78.8,
+              "y": 95,
+              "ball": false
+            },
+            {
+              "n": 6,
+              "x": 98,
+              "y": 95,
+              "ball": true
+            }
+          ],
+          "them": [
+            {
+              "n": 1,
+              "x": 2,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 2,
+              "x": 21.2,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 3,
+              "x": 40.4,
+              "y": 5,
+              "ball": false
+            },
+            {
+              "n": 4,
+              "x": 59.599999999999994,
+              "y": 5,
+              "ball": true
+            },
+            {
+              "n": 5,
+              "x": 78.8,
+              "y": 5,
+              "ball": true
+            },
+            {
+              "n": 6,
+              "x": 98,
+              "y": 5,
+              "ball": false
+            }
+          ],
+          "balls": []
+        },
+        "steps": [
+          {
+            "label": "Our 1,2,6 come up to the line",
+            "summary": "to the line",
+            "dur": 1,
+            "moves": [
+              {
+                "team": "us",
+                "n": 1,
+                "to": [
+                  25,
+                  58
+                ]
+              },
+              {
+                "team": "us",
+                "n": 2,
+                "to": [
+                  50,
+                  58
+                ]
+              },
+              {
+                "team": "us",
+                "n": 6,
+                "to": [
+                  75,
+                  58
+                ]
+              }
+            ]
+          },
+          {
+            "label": "1 and 6 throw at 4 (dodged); 2 fakes",
+            "summary": "1 pump fake · throw at 4",
+            "dur": 1,
+            "throws": [
+              {
+                "from": {
+                  "team": "us",
+                  "n": 1
+                },
+                "to": {
+                  "team": "them",
+                  "n": 4
+                },
+                "outcome": "dodged",
+                "curve": -12
+              },
+              {
+                "from": {
+                  "team": "us",
+                  "n": 6
+                },
+                "to": {
+                  "team": "them",
+                  "n": 4
+                },
+                "outcome": "dodged",
+                "curve": 12
+              }
+            ],
+            "fakes": [
+              {
+                "team": "us",
+                "n": 2,
+                "reps": 1
+              }
+            ],
+            "dodges": [
+              {
+                "team": "them",
+                "n": 4
+              },
+              {
+                "team": "them",
+                "n": 4
+              }
+            ]
+          },
+          {
+            "label": "1 and 6 go back; 2 stays loaded at the line",
+            "summary": "fall back · 1 pump fake",
+            "dur": 1,
+            "moves": [
+              {
+                "team": "us",
+                "n": 1,
+                "to": [
+                  25,
+                  95
+                ]
+              },
+              {
+                "team": "us",
+                "n": 6,
+                "to": [
+                  75,
+                  95
+                ]
+              }
+            ],
+            "fakes": [
+              {
+                "team": "us",
+                "n": 2,
+                "reps": 1
+              }
+            ]
+          },
+          {
+            "label": "2 goes back",
+            "summary": "fall back",
+            "dur": 1,
+            "moves": [
+              {
+                "team": "us",
+                "n": 2,
+                "to": [
+                  50,
+                  95
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "model": "Qwen3-Coder-Next-4bit",
+      "endpoint": "http://100.71.215.30:8000/v1",
+      "milliseconds": 4188,
+      "attempts": [
+        {
+          "text": "[Play \"Short clock cover\"]\n[Players \"6\"]\n[RequiresPlayers \"U:3+\"]\n[RequiresBalls \"U:3\"]\n[Burden \"us\"]\n[ThrowClock \"2-4\"]\n[Blocking \"no-blocking\"]\n[Balls \"U:126 T:45\"]\n\n1. {Our 1,2,6 come up to the line} :1  U126-line\n2. {1 and 6 throw at 4 (dodged); 2 fakes} :1  U1@T4% U6@T4% U2?\n3. {1 and 6 go back; 2 stays loaded at the line} :1  U16-back U2?\n4. {2 goes back} :1  U2-back",
+          "milliseconds": 4186,
+          "usage": {
+            "prompt_tokens": 6212,
+            "completion_tokens": 168,
+            "total_tokens": 6380,
+            "input_tokens": 6212,
+            "output_tokens": 168,
+            "prompt_tokens_details": {
+              "cached_tokens": 4096
+            },
+            "total_time": 4.13
+          },
+          "finishReason": "stop"
+        }
+      ],
+      "semantics": {
+        "passed": false,
+        "checks": [
+          {
+            "name": "players per side",
+            "pass": true
+          },
+          {
+            "name": "us starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "them starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "exact throwers, targets and outcomes; no extra throws",
+            "pass": true
+          },
+          {
+            "name": "volley releases together",
+            "pass": true
+          },
+          {
+            "name": "us no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "them no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "throwers retreat before cover players",
+            "pass": true
+          },
+          {
+            "name": "all holders advance before release",
+            "pass": true
+          },
+          {
+            "name": "cover players fake on release and hold line through thrower retreat",
+            "pass": true
+          },
+          {
+            "name": "no blocking actions",
+            "pass": true
+          },
+          {
+            "name": "no unrequested fakes or repetitions",
+            "pass": false
+          },
+          {
+            "name": "no unrequested blocks",
+            "pass": true
+          },
+          {
+            "name": "no unrequested catches",
+            "pass": true
+          },
+          {
+            "name": "no unrequested grabs",
+            "pass": true
+          },
+          {
+            "name": "no unrequested returns",
+            "pass": true
+          },
+          {
+            "name": "no unrequested outs",
+            "pass": true
+          },
+          {
+            "name": "exact requested passes only",
+            "pass": true
+          },
+          {
+            "name": "condition livePlayers",
+            "pass": true
+          },
+          {
+            "name": "condition balls",
+            "pass": true
+          },
+          {
+            "name": "condition burden",
+            "pass": true
+          },
+          {
+            "name": "condition blocking",
+            "pass": true
+          },
+          {
+            "name": "condition throwClock",
+            "pass": true
+          },
+          {
+            "name": "ruleset not invented or lost",
+            "pass": true
+          },
+          {
+            "name": "adaptedFrom not invented or lost",
+            "pass": true
+          }
+        ]
+      },
+      "originalSemantics": {
+        "passed": true,
+        "checks": [
+          {
+            "name": "players per side",
+            "pass": true
+          },
+          {
+            "name": "us starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "them starts with requested holders",
+            "pass": true
+          },
+          {
+            "name": "exact throwers, targets and outcomes; no extra throws",
+            "pass": true
+          },
+          {
+            "name": "volley releases together",
+            "pass": true
+          },
+          {
+            "name": "us no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "them no unrequested movers",
+            "pass": true
+          },
+          {
+            "name": "throwers retreat before cover players",
+            "pass": true
+          },
+          {
+            "name": "no blocking actions",
+            "pass": true
+          },
+          {
+            "name": "condition livePlayers",
+            "pass": true
+          },
+          {
+            "name": "condition balls",
+            "pass": true
+          },
+          {
+            "name": "condition burden",
+            "pass": true
+          },
+          {
+            "name": "condition throwClock",
+            "pass": true
+          },
+          {
+            "name": "condition blocking",
+            "pass": true
+          },
+          {
+            "name": "ruleset not invented or lost",
+            "pass": true
+          },
+          {
+            "name": "adaptedFrom not invented or lost",
+            "pass": true
+          }
+        ]
+      }
+    }
+  ],
+  "finished": "2026-10-05T03:26:12.202Z",
+  "summary": {
+    "total": 10,
+    "completed": 10,
+    "parsed": 10,
+    "firstPass": 10,
+    "semanticPass": 7
+  },
+  "rescored": {
+    "at": "2026-10-05T03:38:55.711Z",
+    "note": "Reassessed saved model output; no additional inference. Corrected dodged mapping and added reviewed negative tests for extras, real movement, required phases, following beat and revision preservation.",
+    "assessorSHA256": "a1b5ea1d356a8e4e3990e5ea3d096ad1bef7fb4959027d2c99b1990f2abdd581"
+  },
+  "suite": "7 development cases plus 3 related-tactic variations",
+  "sourceReports": [
+    "../runs/2026-10-05T03-24-13-993Z/report.rescored.json",
+    "../runs/2026-10-05T03-25-58-799Z/report.rescored.json"
+  ],
+  "timing": {
+    "minimum": 3.057,
+    "maximum": 6.016,
+    "median": 4.4635
+  }
+}

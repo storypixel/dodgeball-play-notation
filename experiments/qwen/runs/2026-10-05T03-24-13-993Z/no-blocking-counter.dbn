@@ -1,0 +1,11 @@
+[Play "Cover and Counter"]
+[Players "6"]
+[Ruleset "usad-foam-2026"]
+[RequiresPlayers "U:1+ T:1"]
+[RequiresBalls "U:1 T:1"]
+[Blocking "no-blocking"]
+[OpponentState "attacking"]
+[Balls "U:2 T:5"]
+
+1. {Their loaded player takes the line} :1  T5-line T5@U2%
+2. {Their player retreats while we advance and hit} :1.2  T5-deep U2-deep U2@T5!

@@ -1,0 +1,7 @@
+[Play "Wing response"]
+[Players "6"]
+[Balls "U:136 T:24"]
+
+1. {Their loaded players take the line} :1  T24-line
+2. {Their 2 throws at our 6 and misses} :1  T2@U6%
+3. {Their attackers backpedal to deep; our three loaded players move to deep; our 1 hits their 2} :1.2  T24-deep U136-deep U1@T2!

@@ -1,0 +1,24 @@
+{
+  "started": "2026-10-05T03:16:35.238Z",
+  "model": "Qwen3-Coder-Next-4bit",
+  "endpoint": "http://100.71.215.30:8000/v1",
+  "temperature": 0,
+  "promptSHA256": "9c60ded1c04e99d1a289c2ba806e614af3e042dc90c2557f095542baaf39a64b",
+  "casesSHA256": "860e84445c64f0c1c491188c463c9b164e48946a8d6c0e8ca396752e1ed16af3",
+  "training": false,
+  "results": [
+    {
+      "id": "away-retreat",
+      "description": "Eight a side. Call this Away, Maya. We hold balls at 4, 5 and 6; they hold 2, 4 and 6. Only their loaded attackers come to the line and their 4 fakes once. Then their 4 throws at our 2, who dodges. As all three attackers fall back to deep, our three holders step up halfway (deep) and Maya, our 6, hits their 4 on the run. Nobody else throws. Keep the advance, their retreat, and Maya's counter simultaneous.",
+      "error": "fetch failed"
+    }
+  ],
+  "finished": "2026-10-05T03:16:35.253Z",
+  "summary": {
+    "total": 7,
+    "completed": 1,
+    "parsed": 0,
+    "firstPass": 0,
+    "semanticPass": 0
+  }
+}

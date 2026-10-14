@@ -1,0 +1,11 @@
+[Play "Cover and Retreat"]
+[Players "6"]
+[Ruleset "usad-foam-2026"]
+[Burden "us"]
+[ThrowClock "3+"]
+[Blocking "no-blocking"]
+[OpponentState "attacking"]
+[Balls "U:2 T:5"]
+
+1. {Their 5 goes to the line and throws at our 2 who dodges} :1  T5-line T5@U2%
+2. {Their 5 retreats to deep; our 2 advances to deep and hits their 5} :1  T5-deep U2-deep U2@T5!

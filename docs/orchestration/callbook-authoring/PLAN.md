@@ -7,3 +7,12 @@
 
 Use the existing DBN parser and animator. No new framework, database or service.
 Verify with Node tests and Playwright at 320, 390, 768 and 1440 pixels.
+
+## Qwen Proof (Approved After Launch)
+
+1. Complete: isolated local-only Qwen client and evaluation descriptions.
+2. Complete: two development trials, three variations, offline intent reassessment and animated review.
+3. Complete: independent review findings addressed and regression-checked; measured limits documented. No fine-tuning yet.
+
+No public deployment, model training, provider fallback, commits or pushes.
+Keep experiments separate from the shipped composer and converter service.

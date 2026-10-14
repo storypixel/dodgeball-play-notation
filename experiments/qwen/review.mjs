@@ -1,0 +1,21 @@
+import { readFile, writeFile } from 'node:fs/promises';
+import { resolve, dirname, join } from 'node:path';
+if (!process.argv[2]) throw new Error('Usage: node experiments/qwen/review.mjs path/to/report.json');
+const source = resolve(process.argv[2]);
+const report = JSON.parse(await readFile(source,'utf8'));
+const engine = await readFile(new URL('../../vendor/play-animator.js',import.meta.url),'utf8');
+const safe = (text) => text.replace(/<\/script/gi,'<\\/script');
+const html = `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Callbook - local Qwen proof</title>
+<style>*{box-sizing:border-box}body{margin:0;color:#222;background:#fff;font:18px/1.5 Georgia,serif}main{max-width:1100px;margin:auto;padding:28px 24px}h1{font-size:34px;margin:0 0 12px}h2{font-size:25px;margin:28px 0 12px}p{margin:8px 0 20px}.meta,select,label,button,li,a{font:15px/1.5 system-ui,sans-serif}.meta{color:#555}select{padding:10px;max-width:100%;width:360px;background:#fff;color:#222;border:1px solid #aaa}label{display:block;margin:22px 0 8px}.layout{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:start;margin-top:24px}#court{min-width:0}#court:empty{min-height:120px;background:#f1f3f5}#description{white-space:pre-wrap;font-size:18px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.6 ui-monospace,monospace;border-top:1px solid #bbb;padding-top:18px}a{color:#1645a5}li{margin:8px 0}.fail{color:#a41938}.pass{color:#236a44}summary{cursor:pointer}button{padding:8px 12px;background:white;border:1px solid #aaa;color:#222}footer{margin-top:28px;border-top:1px solid #ccc;padding-top:16px}@media(max-width:720px){main{padding:20px 16px}.layout{grid-template-columns:1fr;gap:20px}h1{font-size:29px}}</style>
+<main><h1>Callbook: describe a play</h1><p class="meta" id="meta"></p><p id="summary"></p><label for="case">Test description</label><select id="case"></select><div class="layout"><div><div id="court"></div><p id="result" role="status"></p><a id="edit" target="_blank" rel="noopener noreferrer">Open generated play in the editor</a></div><div><h2>The description</h2><p id="description"></p><h2>Intent checks</h2><ul id="checks"></ul></div></div><details><summary>Generated DBN</summary><pre id="dbn"></pre></details><footer><p class="meta">Local prompting experiment, not a fine-tuned model. Checks cover selected explicit requirements, not tournament legality or every tactical detail. No private plays were used for training.</p></footer></main>
+<script>${safe(engine)}</script><script type="application/json" id="data">${JSON.stringify(report).replace(/</g,'\\u003c')}</script><script>
+const report=JSON.parse(document.getElementById('data').textContent), $=id=>document.getElementById(id);let player=null;
+$('meta').textContent=report.model+' | Laptop inference | '+report.started;
+$('summary').textContent=report.summary.parsed+'/'+report.summary.total+' parsed; '+report.summary.semanticPass+'/'+report.summary.total+' passed the automated intent checks.';
+report.results.forEach((r,i)=>{const o=document.createElement('option');o.value=i;o.textContent=r.id;$('case').append(o)});
+function render(){const r=report.results[Number($('case').value)];if(player)player.destroy();$('court').replaceChildren();$('description').textContent=r.description;$('dbn').textContent=r.dbn||r.error;$('checks').replaceChildren();for(const c of r.semantics?.checks||[]){const li=document.createElement('li');li.textContent=(c.pass?'PASS: ':'FAIL: ')+c.name;li.className=c.pass?'pass':'fail';$('checks').append(li)}$('result').textContent=r.error||((r.milliseconds/1000).toFixed(1)+' seconds; '+r.attempts.length+' model call(s).');$('edit').hidden=!r.dbn;if(r.dbn)$('edit').href='https://iamnotsam.com/dodgeball-play-notation/builder.html#dbn='+encodeURIComponent(r.dbn);if(r.play){const island=document.createElement('div'),root=island.attachShadow({mode:'open'}),host=document.createElement('div');root.append(host);$('court').append(island);player=DodgeballPlay.mount(host,r.play,{chrome:'minimal',prose:false})}}
+$('case').addEventListener('change',render);render();window.QwenProof={player:()=>player,report};
+</script></html>`;
+const dest = join(dirname(source),'review.html');
+await writeFile(dest,html);
+console.log(dest);

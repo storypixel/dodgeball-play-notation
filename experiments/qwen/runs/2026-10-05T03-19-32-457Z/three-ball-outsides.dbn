@@ -1,0 +1,10 @@
+[Play "Outside 4, 1"]
+[Badge "3-ball"]
+[Call "Outside 4, 1"]
+[Desc "Three-ball Outsides 4, 1. Our holders are 1, 4 and 8; their holders are 3 and 7. Only our holders huddle, then fan to the front line. All three pump fake once together. In the next beat, our outside holders 1 and 8 throw together at their 4 and hit. Our middle holder 4 does not throw. Nobody on their team attacks."]
+[Balls "U:148 T:37"]
+
+1. {Our holders huddle tightly} :0.8  U148-huddle
+2. {Our holders fan to the front line} :0.9  U148-line
+3. {All three pump fake once together} :1.1  U148?
+4. {Outside 4, 1: 1 and 8 throw at their 4 and hit} :1.0  U1@T4! U8@T4!

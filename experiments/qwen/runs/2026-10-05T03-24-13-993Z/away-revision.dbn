@@ -1,0 +1,9 @@
+[Play "Away"]
+[Badge "3-ball defense"]
+[Call "Away, Maya"]
+[Desc "We hold balls at 4, 5 and 6; they hold 2, 4 and 6. Their loaded attackers come to the line; their 4 fakes once, then throws at our 2 (dodged). As all three attackers fall back to deep, our three holders step up halfway (deep) and Maya, our 6, hits their 2 on the run."]
+[Balls "U:456 T:246"]
+
+1. {Their loaded attackers take the line; their 4 fakes once} :1  T246-line T4?
+2. {Their 4 throws at our 2, who dodges} :1  T4@U2%
+3. {Their attackers fall back to deep; our holders step up halfway; Maya hits their 2 on the run} :1.2  T246-deep U456-deep U6@T2!

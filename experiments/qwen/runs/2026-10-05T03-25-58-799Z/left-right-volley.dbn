@@ -1,0 +1,10 @@
+[Play "Left-right volley"]
+[Badge "3-ball attack"]
+[Call "Left-right"]
+[Desc "Our three ball-holders meet in a huddle, fan to the line, pump fake together, then 2 and 7 throw at their 6 simultaneously — both dodged. 5 keeps the ball; 1 and 8 stay put."]
+[Balls "U:257 T:18"]
+
+1. {Our three holders meet in a huddle} :0.8  U257-huddle
+2. {Our three holders spread to the line} :0.9  U257-line
+3. {Each makes one pump fake at the same time} :1.0  U257?
+4. {2 and 7 throw at 6; both dodged; 5 keeps the ball} :1.1  U2@T6% U7@T6%

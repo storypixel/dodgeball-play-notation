@@ -1,0 +1,8 @@
+[Play "Mirror Counter"]
+[Players "8"]
+[Balls "U:147 T:246"]
+
+1. {Their holders advance to the line} :1  T246-line
+2. {Their middle throws at our 4, who dodges} :1  T4@U4%
+3. {Their holders retreat to deep} :1  T246-deep
+4. {Our holders advance to deep; our middle throws at their 4 and hits} :1  U147-deep U4@T4!
